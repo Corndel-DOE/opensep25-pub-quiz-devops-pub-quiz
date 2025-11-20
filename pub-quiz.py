@@ -19,7 +19,11 @@ quiz_questions = [
         "question": "World Famous Auther jrr tolkien made an amazing fanatsy seriers but what was his",
         "options": ["A) The Hobbit", "B) Lord Of The Rings", "C) HitchHikers Guide To the galexy", "D) who knows"],
         "answer": "A"
-       
+    },
+    {
+        "question": "If life give you lemons what do you make out of it",
+        "options": ["A) Lemonaded", "B) Cake", "C) Soup", "D) A Ford f-150 pickup truck"],
+        "answer": "A"
     },
 ]
 
