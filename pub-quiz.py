@@ -1,5 +1,5 @@
 # Welcome message for the quiz
-print("Welcome to the Pub Quiz!")
+print("Welcome to the Pub Quiz! There are 5 questions to answer.")
 
 # List of questions, options, and answers
 quiz_questions = [
@@ -48,4 +48,4 @@ for question in quiz_questions:
         print(f"Wrong! The correct answer was {question['answer']}.")
 
 # Goodbye message
-print("Thanks for playing the Pub Quiz!")
+print("Thanks for playing the Pub Quiz! Have a great day. :)")
