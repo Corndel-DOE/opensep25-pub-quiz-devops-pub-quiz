@@ -13,6 +13,21 @@ quiz_questions = [
         "options": ["A) 3", "B) 4", "C) 5", "D) 22"],
         "answer": "B"
     },
+        {
+        "question": "Which fruit is used to make wine?",
+        "options": ["A) Apple", "B) Grape", "C) Banana", "D) Orange"],
+        "answer": "B"
+    },
+        {
+        "question": "What colour is the sky on a clear day?",
+        "options": ["A) Green", "B) Blue", "C) Red", "D) Yellow"],
+        "answer": "B"
+    },
+        {
+        "question": "What does “www” stand for in a website address?",
+        "options": ["A) Wide World Web", "B) World Wide Web", "C) Web World Wide", "D) World Web Wide"],
+        "answer": "B"
+    },
     # Learners can add more questions here following the same structure
 ]
 
