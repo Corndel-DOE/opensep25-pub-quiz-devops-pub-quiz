@@ -11,13 +11,15 @@ quiz_questions = [
     },
     {
         "question": "What is the meaning of life?",
-        "options": ["A) 42", "B) An egg", "C) A giant turtle floating through space", "D) who knows"],
+        "options": ["A) 42", "B) An egg", "C) A giant turtel floating through space", "D) who knows"],
         "answer": "A"
     },
 
     {
-        "question": "World Famous Auther jrr tolkien made an amazing fanatsy seriers but what was his first book",
-        "answer": "The Hobbit"
+        "question": "World Famous Auther jrr tolkien made an amazing fanatsy seriers but what was his",
+        "options": ["A) The Hobbit", "B) Lord Of The Rings", "C) HitchHikers Guide To the galexy", "D) who knows"],
+        "answer": "A"
+       
     },
 ]
 
