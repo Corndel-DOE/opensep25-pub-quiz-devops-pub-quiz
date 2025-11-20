@@ -13,6 +13,18 @@ quiz_questions = [
         "options": ["A) Charles Dickens", "B) Mark Twain", "C) Jane Austen", "D) William Shakespeare"],
         "answer": "D"
     },
+
+    {
+        "question": "What is the main ingredient in traditional Guinness beer?",
+        "options": ["A) Barley", "B) Wheat", "C) Corn", "D) Rye"],
+        "answer": "A"
+    },
+    {
+        "question": "Name the UK city famous for its Roman baths:",
+        "options": [],  # Non-multiple-choice question
+        "answer": "BATH"
+    }
+
     # Learners can add more questions here following the same structure
 ]
 
@@ -42,16 +54,18 @@ print(f"Your final score is {score} out of {len(quiz_questions)}.")
 
 
 # Performance summary
+
+# Performance summary
 total = len(quiz_questions)
-print(f"You scored {score}/{total}.")
+print(f"\nYou scored {score}/{total}.")
 if score == total:
-    print("Performance: Brilliant! You nailed it.")
+    print("Performance: Top marks! You’re the landlord of knowledge—time for a celebratory pint!")
 elif score >= total * 0.75:
-    print("Performance: Great job!")
+    print("Performance: Great job! You’ve earned a round on the house.")
 elif score >= total * 0.5:
-    print("Performance: Not bad—solid effort.")
+    print("Performance: Not bad—grab yourself a half pint and keep quizzing!")
 else:
-    print("Performance: Keep practicing!")
+    print("Performance: Ouch! Better stick to the crisps and try again next time.")
 
 # Goodbye message
 print("Thanks for playing the Pub Quiz!")
