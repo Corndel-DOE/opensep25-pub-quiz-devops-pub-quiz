@@ -1,5 +1,6 @@
 # Welcome message for the quiz
-print("Welcome to the Pub Quiz!")
+print ("welcome to the underground pub quiz")
+print ("Brough to you by our sponcers the random fish & chips shop")
 
 # List of questions, options, and answers
 quiz_questions = [
@@ -9,11 +10,21 @@ quiz_questions = [
         "answer": "B"
     },
     {
-        "question": "What is 2 + 2?",
-        "options": ["A) 3", "B) 4", "C) 5", "D) 22"],
-        "answer": "B"
+        "question": "What is the meaning of life?",
+        "options": ["A) 42", "B) An egg", "C) A giant turtel floating through space", "D) who knows"],
+        "answer": "A"
     },
-    # Learners can add more questions here following the same structure
+
+    {
+        "question": "World Famous Auther jrr tolkien made an amazing fanatsy seriers but what was his",
+        "options": ["A) The Hobbit", "B) Lord Of The Rings", "C) HitchHikers Guide To the galexy", "D) who knows"],
+        "answer": "A"
+    },
+    {
+        "question": "If life give you lemons what do you make out of it",
+        "options": ["A) Lemonaded", "B) Cake", "C) Soup", "D) A Ford f-150 pickup truck"],
+        "answer": "A"
+    },
 ]
 
 # Loop through each question
